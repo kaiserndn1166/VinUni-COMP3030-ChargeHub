@@ -103,15 +103,11 @@ Proposed allocation pending team registration. For a three-person team, the appl
 
 ## Project timeline
 
-Only the first deadline is confirmed. Later weeks are proposed planning targets relative to Milestone 1.
+**Milestone 1 is due on 13 December 2026 at 23:59.** The team will register, finalize the scope and submit the public repository link on Canvas. The following four-week development schedule is provisional.
 
-| Target | Planned work | Deliverable |
+| Week | Planned work | Deliverable |
 | --- | --- | --- |
-| 13 December 2026, 23:59 | Register team, finalize scope and publish proposal | Public repository link for Canvas |
-| Week 2 | Validate business rules and cardinalities | ERD and data dictionary |
-| Week 3 | Map entities to relations and review dependencies | Normalized schema and 3NF justification |
-| Week 4 | Implement constraints and generate synthetic data | Rebuildable MySQL database |
-| Week 5 | Implement booking transactions and reporting queries | SQL tests, views and example results |
-| Week 6 | Connect Flask to MySQL and build user workflows | Working reservation and billing demo |
-| Week 7 | Test simultaneous bookings, payment retries and search performance | Test results and revised indexes |
-| Week 8 | Review findings and rehearse the demonstration | Final report, presentation and demo |
+| 1 · 14–20 Dec 2026 | Confirm business rules and cardinalities, map entities to tables and check functional dependencies. | ERD, data dictionary and schema with 3NF justification |
+| 2 · 21–27 Dec 2026 | Build the MySQL schema, seed sample data and implement booking transactions, billing and reporting queries. | Rebuildable database, SQL tests and sample reports |
+| 3 · 28 Dec 2026 – 3 Jan 2027 | Connect Flask to MySQL, enforce role permissions and integrate the booking, charging and payment screens with the operator dashboard. | Working prototype from charger search to receipt |
+| 4 · 4–10 Jan 2027 | Test simultaneous bookings, payment retries and search performance. Fix defects, review indexes and rehearse the demo. | Test results, final report, slides and live demo |
